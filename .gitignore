@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller 打包
+build/
+dist/*.exe
+*.spec
+*.manifest
+
+# 项目下载的资源（用户数据）
+seekfree_downloads/
+
+# 监测缓存文件
+monitor_cache.json
+enhanced_cache.json
+*_cache.json
+
+# 日志文件
+*.log
+monitor.log
+downloader.log
+
+# 报告文件
+report_*.json
+download_report.txt
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*.old
+temp/
+tmp/
+
+# Claude 临时文件
+.claude/
