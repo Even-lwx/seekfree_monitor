@@ -1,0 +1,39 @@
+{
+  "notification": {
+    "enabled": true,
+    "methods": [
+      "console"
+    ],
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender": "your_email@gmail.com",
+      "password": "your_app_password",
+      "recipient": "recipient@example.com"
+    },
+    "wechat": {
+      "webhook_url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_KEY"
+    },
+    "desktop": {
+      "enabled": true
+    }
+  },
+  "crawl": {
+    "max_depth": 3,
+    "delay": 0.5,
+    "max_pages": 100,
+    "exclude_patterns": [
+      "/search",
+      "/login",
+      "/register",
+      "/cart",
+      "/checkout"
+    ]
+  },
+  "gitee": {
+    "access_token": "",
+    "organizations": [
+      "seekfree"
+    ]
+  }
+}

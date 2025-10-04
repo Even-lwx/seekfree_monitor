@@ -1,0 +1,114 @@
+═══════════════════════════════════════════════════════
+        逐飞资源管理器 - 快速使用指南
+═══════════════════════════════════════════════════════
+
+📌 快速启动
+═══════════════════════════════════════════════════════
+双击运行：run_gui.bat
+
+或打包成 EXE：
+双击运行：打包成EXE.bat
+生成文件：dist\逐飞资源管理器.exe
+
+
+🔑 SSH 密钥配置（克隆私有仓库）
+═══════════════════════════════════════════════════════
+
+1. 生成 SSH 密钥（首次使用）
+   打开 Git Bash 或命令行：
+
+   ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+
+   提示输入保存位置时，直接按回车（默认保存到 ~/.ssh/id_rsa）
+   提示输入密码时，可以留空或设置密码
+
+2. 复制公钥到 Gitee
+
+   Windows:
+   type %USERPROFILE%\.ssh\id_rsa.pub
+
+   Linux/Mac:
+   cat ~/.ssh/id_rsa.pub
+
+   复制输出的内容，然后：
+   - 登录 Gitee：https://gitee.com/profile/sshkeys
+   - 点击"添加公钥"
+   - 粘贴复制的内容
+   - 保存
+
+3. 在软件中配置
+
+   打开软件 → "下载"标签页：
+
+   a) SSH 私钥路径：
+      Windows: C:/Users/你的用户名/.ssh/id_rsa
+      Linux:   /home/你的用户名/.ssh/id_rsa
+      Mac:     /Users/你的用户名/.ssh/id_rsa
+
+   b) 克隆方式：选择 "SSH"
+
+   c) 仓库 URL 格式：
+      git@gitee.com:seekfree/seekfree_libraries.git
+      （注意：不是 https:// 开头）
+
+4. 开始下载
+   点击"开始下载"按钮
+
+
+📦 仓库 URL 格式对照
+═══════════════════════════════════════════════════════
+
+HTTPS 格式（公开仓库）：
+✓ https://gitee.com/用户名/仓库名.git
+✓ https://github.com/用户名/仓库名.git
+
+SSH 格式（私有仓库，需配置密钥）：
+✓ git@gitee.com:用户名/仓库名.git
+✓ git@github.com:用户名/仓库名.git
+
+
+🛠️ 常见问题
+═══════════════════════════════════════════════════════
+
+Q: Authentication failed
+A: 仓库是私有的，需要配置 SSH 密钥（见上方步骤）
+
+Q: Could not find SSH key file
+A: 检查 SSH 私钥路径是否正确填写
+
+Q: Permission denied (publickey)
+A: SSH 公钥未添加到 Gitee，重新执行步骤2
+
+Q: 怎么知道我的 SSH 密钥在哪？
+A: 默认位置：
+   Windows: C:\Users\你的用户名\.ssh\id_rsa
+   Linux/Mac: ~/.ssh/id_rsa
+
+
+💡 使用技巧
+═══════════════════════════════════════════════════════
+
+1. 测试连接
+   在 Git Bash 中输入：
+   ssh -T git@gitee.com
+
+   如果显示 "Hi 你的用户名! ..." 说明配置成功
+
+2. 批量克隆
+   在"Git 仓库列表"中每行输入一个仓库 URL
+   可以混合使用 HTTPS 和 SSH 格式
+
+3. 自动更新
+   重复运行会自动执行 git pull 更新已有仓库
+
+
+📞 获取帮助
+═══════════════════════════════════════════════════════
+
+详细文档：README.md
+项目架构：CLAUDE.md
+配置文件：download_config.json
+
+日志文件：
+- monitor.log      (监测日志)
+- downloader.log   (下载日志)

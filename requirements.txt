@@ -1,0 +1,6 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# 增强版监测系统依赖
+win10toast>=0.9  # Windows桌面通知（仅Windows）
